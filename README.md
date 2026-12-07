@@ -1,47 +1,49 @@
 # Hello, I'm Beby Schalke Efrian Nugraha
 
-I'm a cloud-focused developer with expertise in AWS architecture and a growing interest in scalable web applications. My primary strength lies in designing and implementing cloud infrastructure solutions, with hands-on experience in AWS services and infrastructure as code. While I'm expanding my skills into full-stack development, my core passion remains in building robust, efficient cloud systems that form the foundation for modern applications.
+I'm a Linux system administration and cloud infrastructure enthusiast with hands-on lab and internship experience across AWS, OpenStack, Ceph, and Kubernetes. I enjoy building, automating, and troubleshooting server environments, container orchestration, and monitoring stacks. Outside of infrastructure, I also spend time learning game development with Unity.
 
-**Portfolio:** -  
+**Notes & Runbooks:** [github.com/destraxion/notes](https://github.com/destraxion/notes)  
 **Credly:** [credly.com/users/beby-schalke](https://www.credly.com/users/beby-schalke)
 
-## Skills & Expertise
+## Skills & Tools
 
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-
-### Frameworks & Libraries
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![Hono](https://img.shields.io/badge/Hono-FF6E30?style=flat&logo=hono&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-FF5D01?style=flat&logo=astro&logoColor=white)
-
-### Tools & Platforms
+### Cloud & Virtualization
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=google-cloud&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![OpenStack](https://img.shields.io/badge/OpenStack-ED1944?style=flat&logo=openstack&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat&logo=debian&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
 
-### Areas of Interest
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![DevOps](https://img.shields.io/badge/DevOps-007396?style=flat&logo=devops&logoColor=white)
-![Cloud Computing](https://img.shields.io/badge/Cloud_Computing-FF9900?style=flat&logo=cloud&logoColor=white)
+### Containers & Orchestration
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![ArgoCD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat&logo=argo&logoColor=white)
+![Ceph](https://img.shields.io/badge/Ceph-EF5C55?style=flat&logo=ceph&logoColor=white)
+
+### Infrastructure as Code & Automation
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat&logo=gitlab&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+### Observability & Other Interests
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
 
 ## GitHub Activity 📊
 
-[![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=desxtra&theme=tokyonight)](https://github.com/desxtra)
+[![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=destraxion&theme=tokyonight)](https://github.com/destraxion)
 
 ## Currently Exploring
 
-- Cloud Computing & Architecture (AWS, GCP)
-- Infrastructure as Code (Terraform)
-- Modern Web Frameworks (Astro, Hono)
+- High-Availability Kubernetes & GitOps (ArgoCD, OpenBao, External Secrets)
+- Private Cloud & Distributed Storage (OpenStack, Ceph)
+- Infrastructure Automation (Terraform, Ansible)
+- Observability & Alerting (VictoriaMetrics, Grafana)
 - Game Development (Unity)
 
 ## Connect With Me
@@ -52,4 +54,4 @@ I'm a cloud-focused developer with expertise in AWS architecture and a growing i
 
 ---
 
-*Last updated: May 2026*
+*Last updated: December 2026*
